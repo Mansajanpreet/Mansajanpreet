@@ -1,4 +1,4 @@
-# Hi, I'm Mansajanpreet 👋
+# Hi, I'm Mansajanpreet
 
 I'm a **Bachelor's student in Software Development at Kristianstad University, Sweden**, developing my programming skills through coursework and hands-on practice.
 
